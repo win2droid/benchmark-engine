@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "win2droid-benchmark-engine"
+version = "0.1.0"
+description = "Deterministic frontend parsers and benchmark metrics for Win2Droid Atlas"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.6,<1", "mypy>=1.11,<2"]
+
+[project.scripts]
+win2droid-benchmark = "win2droid_benchmark_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+win2droid_benchmark_engine = ["contracts/*.json", "metrics/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

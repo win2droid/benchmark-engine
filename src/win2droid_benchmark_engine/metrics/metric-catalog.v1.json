@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "metrics": [
+    {
+      "key": "fps.average",
+      "unit": "frames_per_second",
+      "requires": "verified_game_frame_intervals",
+      "status": "planned"
+    },
+    {
+      "key": "fps.low_1_percent",
+      "unit": "frames_per_second",
+      "requires": "verified_game_frame_intervals_and_minimum_sample_count",
+      "status": "planned"
+    },
+    {
+      "key": "fps.low_0_1_percent",
+      "unit": "frames_per_second",
+      "requires": "verified_game_frame_intervals_and_minimum_sample_count",
+      "status": "planned"
+    },
+    {
+      "key": "frametime.p50",
+      "unit": "milliseconds",
+      "requires": "verified_game_frame_intervals",
+      "status": "planned"
+    },
+    {
+      "key": "frametime.p95",
+      "unit": "milliseconds",
+      "requires": "verified_game_frame_intervals",
+      "status": "planned"
+    },
+    {
+      "key": "frametime.p99",
+      "unit": "milliseconds",
+      "requires": "verified_game_frame_intervals",
+      "status": "planned"
+    },
+    {
+      "key": "battery.drain_rate",
+      "unit": "percent_per_hour",
+      "requires": "timestamped_battery_samples_and_charge_state",
+      "status": "planned"
+    },
+    {
+      "key": "temperature.gpu_peak",
+      "unit": "celsius",
+      "requires": "timestamped_gpu_temperature_samples_and_sensor_identity",
+      "status": "planned"
+    }
+  ]
+}
