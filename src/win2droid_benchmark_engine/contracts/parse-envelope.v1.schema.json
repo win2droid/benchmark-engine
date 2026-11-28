@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://win2droid-atlas.invalid/schemas/parse-envelope.v1.json",
-  "title": "Win2Droid Atlas Parse Envelope v1",
+  "$id": "https://win2droid.invalid/schemas/parse-envelope.v1.json",
+  "title": "Win2Droid Parse Envelope v1",
   "type": "object",
   "additionalProperties": false,
   "required": [

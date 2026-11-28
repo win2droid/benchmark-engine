@@ -37,7 +37,7 @@ Defines how supported setting categories are mapped and how evidence coverage is
 | Performance | `metrics.*` | validated source samples only |
 
 ### Coverage status
-`captured`, `detected`, `user_reported`, `not_exported`, `unknown`, `not_applicable`. Each mapping includes frontend version range, source file, locator, parser test and last verified date.
+`configured`, `effective`, `detected`, `loaded`, `observed`, `user_reported`, `unknown`, `conflicted`, `not_exported`, `not_applicable`. These are the exact values in `src/win2droid_benchmark_engine/contracts/parse-envelope.v1.schema.json`; that schema is the owner, so this list must not add or omit a value. Each mapping includes frontend version range, source file, locator, parser test and last verified date.
 
 ## 4. Algorithms
 The parser coverage table is updated only when a fixture demonstrates the field. Runtime evidence may upgrade a configured value to effective/loaded, but must not overwrite the source observation. A field missing from a log remains `unknown` or `not_exported` depending on verified coverage.
